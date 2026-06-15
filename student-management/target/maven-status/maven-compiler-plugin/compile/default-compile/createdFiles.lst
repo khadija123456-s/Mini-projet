@@ -1,0 +1,8 @@
+com\school\student\dao\StudentDAOImpl.class
+com\school\student\servlet\StudentDeleteServlet.class
+com\school\student\util\DatabaseUtil.class
+com\school\student\servlet\StudentEditServlet.class
+com\school\student\servlet\StudentAddServlet.class
+com\school\student\model\Student.class
+com\school\student\dao\StudentDAO.class
+com\school\student\servlet\StudentListServlet.class
